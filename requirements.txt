@@ -29,7 +29,7 @@ markupsafe==3.0.4
     #   werkzeug
 requests==2.34.2
     # via -r requirements.in
-sentry-sdk==2.75.0
+sentry-sdk==3.0.1
     # via -r requirements.in
 urllib3==2.8.0
     # via
